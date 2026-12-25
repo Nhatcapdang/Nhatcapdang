@@ -25,3 +25,5 @@
 </div>
 
 [![Nhatcapdang's GitHub stats](https://gitshine.com/card/Nhatcapdang)](https://gitshine.com/stats/Nhatcapdang)
+
+[![Nhatcapdang's GitHub stats](https://gitshine.com/card/Nhatcapdang?theme=catppuccin)](https://gitshine.com/stats/Nhatcapdang)
