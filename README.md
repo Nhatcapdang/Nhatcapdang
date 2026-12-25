@@ -23,3 +23,5 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nhatcapdang&amp;theme=radical&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=false&amp;layout=compact" alt="">
 
 </div>
+
+[![Nhatcapdang's GitHub stats](https://gitshine.com/card/Nhatcapdang)](https://gitshine.com/stats/Nhatcapdang)
